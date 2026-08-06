@@ -1,4 +1,4 @@
-# Tech Store - E-commerce Platform
+# Medicine Store - E-commerce Platform
 
 A modern e-commerce platform built with Laravel and Vue.js, designed to provide a seamless online shopping experience for tech products.
 
@@ -40,7 +40,7 @@ Tech Store is a full-featured e-commerce platform specializing in tech products.
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd tech-store
+   cd Medicine-store
    ```
 
 2. **Install PHP dependencies**
